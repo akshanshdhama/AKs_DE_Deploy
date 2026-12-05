@@ -1,0 +1,33 @@
+{
+	"$schema": "https://schema.management.azure.com/schemas/2015-01-01/deploymentParameters.json#",
+	"contentVersion": "1.0.0.0",
+	"parameters": {
+		"factoryName": {
+			"value": "dakshansh2611adf2"
+		},
+		"ls_Snowflake_password": {
+			"value": ""
+		},
+		"ls_Snowflake_properties_typeProperties_database": {
+			"value": "akshansh1_db"
+		},
+		"ls_Snowflake_properties_typeProperties_role": {
+			"value": "ACCOUNTADMIN"
+		},
+		"ls_Snowflake_properties_typeProperties_host": {
+			"value": "CQAMQAK-KY68669.snowflakecomputing.com"
+		},
+		"ls_blob_staging_sasUri": {
+			"value": ""
+		},
+		"ls_souce_adls_sasUri": {
+			"value": ""
+		},
+		"containerUri": {
+			"value": ""
+		},
+		"containerSasToken": {
+			"value": ""
+		}
+	}
+}
