@@ -1,0 +1,16 @@
+{
+	"name": "dakshansh2611adf2",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "eastus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "4427c65e-9c99-4ac9-b742-6996eb85d76a",
+		"tenantId": "20a26aec-a0a5-49e9-871d-cd1c88a471f5"
+	}
+}
