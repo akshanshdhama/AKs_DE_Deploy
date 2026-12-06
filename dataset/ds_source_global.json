@@ -8,11 +8,19 @@
 		"parameters": {
 			"ds_param_soucepath": {
 				"type": "string"
+			},
+			"ds_param_source_SheetName": {
+				"type": "string",
+				"defaultValue": "'Sheet1'"
 			}
 		},
 		"annotations": [],
 		"type": "Excel",
 		"typeProperties": {
+			"sheetName": {
+				"value": "@dataset().ds_param_source_SheetName",
+				"type": "Expression"
+			},
 			"location": {
 				"type": "AzureBlobFSLocation",
 				"fileSystem": {
