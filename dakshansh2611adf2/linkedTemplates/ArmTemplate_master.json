@@ -15,6 +15,10 @@
 			"type": "secureString",
 			"metadata": "Secure string for 'accountKey' of 'ls_sink_adls'"
 		},
+		"ls_sql_db_password": {
+			"type": "secureString",
+			"metadata": "Secure string for 'password' of 'ls_sql_db'"
+		},
 		"ls_Snowflake_properties_typeProperties_database": {
 			"type": "string",
 			"defaultValue": "akshansh1_db"
@@ -42,6 +46,18 @@
 		"ls_souce_adls_sasUri": {
 			"type": "secureString",
 			"metadata": "Secure string for 'sasUri' of 'ls_souce_adls'"
+		},
+		"ls_sql_db_properties_typeProperties_server": {
+			"type": "string",
+			"defaultValue": "dakshansh2612server.database.windows.net"
+		},
+		"ls_sql_db_properties_typeProperties_database": {
+			"type": "string",
+			"defaultValue": "dakshansh2612db"
+		},
+		"ls_sql_db_properties_typeProperties_userName": {
+			"type": "string",
+			"defaultValue": "skpadmin"
 		},
 		"containerUri": {
 			"type": "string",
@@ -76,6 +92,9 @@
 					"ls_sink_adls_accountKey": {
 						"value": "[parameters('ls_sink_adls_accountKey')]"
 					},
+					"ls_sql_db_password": {
+						"value": "[parameters('ls_sql_db_password')]"
+					},
 					"ls_Snowflake_properties_typeProperties_database": {
 						"value": "[parameters('ls_Snowflake_properties_typeProperties_database')]"
 					},
@@ -96,6 +115,15 @@
 					},
 					"ls_souce_adls_sasUri": {
 						"value": "[parameters('ls_souce_adls_sasUri')]"
+					},
+					"ls_sql_db_properties_typeProperties_server": {
+						"value": "[parameters('ls_sql_db_properties_typeProperties_server')]"
+					},
+					"ls_sql_db_properties_typeProperties_database": {
+						"value": "[parameters('ls_sql_db_properties_typeProperties_database')]"
+					},
+					"ls_sql_db_properties_typeProperties_userName": {
+						"value": "[parameters('ls_sql_db_properties_typeProperties_userName')]"
 					}
 				}
 			},

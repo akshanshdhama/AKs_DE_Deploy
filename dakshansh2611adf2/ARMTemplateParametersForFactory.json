@@ -11,6 +11,9 @@
 		"ls_sink_adls_accountKey": {
 			"value": ""
 		},
+		"ls_sql_db_password": {
+			"value": ""
+		},
 		"ls_Snowflake_properties_typeProperties_database": {
 			"value": "akshansh1_db"
 		},
@@ -31,6 +34,15 @@
 		},
 		"ls_souce_adls_sasUri": {
 			"value": ""
+		},
+		"ls_sql_db_properties_typeProperties_server": {
+			"value": "dakshansh2612server.database.windows.net"
+		},
+		"ls_sql_db_properties_typeProperties_database": {
+			"value": "dakshansh2612db"
+		},
+		"ls_sql_db_properties_typeProperties_userName": {
+			"value": "skpadmin"
 		}
 	}
 }
