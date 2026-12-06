@@ -10,8 +10,7 @@
 				"type": "string"
 			},
 			"ds_param_source_SheetName": {
-				"type": "string",
-				"defaultValue": "'Sheet1'"
+				"type": "string"
 			}
 		},
 		"annotations": [],

@@ -57,7 +57,16 @@
 								"secureOutput": false,
 								"secureInput": false
 							},
-							"userProperties": [],
+							"userProperties": [
+								{
+									"name": "Source",
+									"value": "@{concat(item().source_container,'/',item().source_directory)}//"
+								},
+								{
+									"name": "Destination",
+									"value": "@{concat(item().sink_container,'/',item().sink_directory)}//"
+								}
+							],
 							"typeProperties": {
 								"source": {
 									"type": "ExcelSource",
@@ -97,7 +106,8 @@
 										"ds_param_soucepath": {
 											"value": "@concat(item().source_container,'/',item().source_directory)",
 											"type": "Expression"
-										}
+										},
+										"ds_param_source_SheetName": "Sheet1"
 									}
 								}
 							],
