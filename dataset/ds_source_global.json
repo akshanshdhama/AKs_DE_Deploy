@@ -1,0 +1,26 @@
+{
+	"name": "ds_source_global",
+	"properties": {
+		"linkedServiceName": {
+			"referenceName": "ls_souce_adls",
+			"type": "LinkedServiceReference"
+		},
+		"parameters": {
+			"ds_param_soucepath": {
+				"type": "string"
+			}
+		},
+		"annotations": [],
+		"type": "Excel",
+		"typeProperties": {
+			"location": {
+				"type": "AzureBlobFSLocation",
+				"fileSystem": {
+					"value": "@dataset().ds_param_soucepath",
+					"type": "Expression"
+				}
+			}
+		},
+		"schema": []
+	}
+}

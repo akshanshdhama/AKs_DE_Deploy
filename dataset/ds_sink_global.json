@@ -1,0 +1,26 @@
+{
+	"name": "ds_sink_global",
+	"properties": {
+		"linkedServiceName": {
+			"referenceName": "ls_souce_adls",
+			"type": "LinkedServiceReference"
+		},
+		"parameters": {
+			"ds_param_sink": {
+				"type": "string"
+			}
+		},
+		"annotations": [],
+		"type": "DelimitedText",
+		"typeProperties": {
+			"location": {
+				"type": "AzureBlobFSLocation"
+			},
+			"columnDelimiter": ",",
+			"escapeChar": "\\",
+			"firstRowAsHeader": true,
+			"quoteChar": "\""
+		},
+		"schema": []
+	}
+}
